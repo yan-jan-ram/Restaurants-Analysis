@@ -192,7 +192,7 @@ Popular serve types
 
 Best-selling meals
 
-### 3. Member Behaviour & Retention
+### 3. Member Behavioural Analysis
 
 ![Dashboard](Screenshots/Member-Behavioral-Analysis.png)
 
