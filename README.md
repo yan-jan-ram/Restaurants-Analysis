@@ -72,20 +72,8 @@ serve_types
 ```
 
 #### Structure
-```
-model-view
-│
-├── orders (fact table)
-│
-├── members
-├── restaurants
-├── meals
-├── restaurant_types
-├── member_cities
-├── restaurant_cities
-├── serve_types
-└── calendar
-```
+
+![Model View](screenshots/Model-View.png)
 
 This structure enables efficient filtering across dashboards.
 
