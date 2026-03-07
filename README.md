@@ -71,7 +71,7 @@ restaurants
 serve_types
 ```
 
-### Structure
+#### Structure
 ```
 model-view
 │
@@ -169,6 +169,7 @@ DIVIDE(
 ```
 
 ## Key Dashboards / Screenshots
+
 ### 1. Overview Dashboard
 
 Shows platform-level KPIs:
@@ -266,6 +267,8 @@ Add forecasting for order demand.
 Implement customer segmentation (RFM).
 
 Build drill-through reports for restaurants.
+
+---
 
 #### Author
 
