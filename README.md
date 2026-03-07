@@ -236,7 +236,7 @@ Restaurant growth comparison
 
 ### 5. Financial & Operational Metrics
 
-![Dashboard](screenshots/Financial and Operational Metrics.png)
+![Dashboard](screenshots/Financial%90and%90Operational%90Metrics.png)
 
 #### Insights:
 
