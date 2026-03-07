@@ -16,7 +16,7 @@ CSV datasets are not included for security and licensing reasons.
 
 ---
 
-# Business Objective
+## Business Objective
 
 Help restaurant platforms and operations teams understand:
 
@@ -35,7 +35,7 @@ The analysis supports operational decision-making such as:
 
 ---
 
-# Tech Stack
+## Tech Stack
 
 | Component | Usage |
 |----------|------|
@@ -46,8 +46,10 @@ The analysis supports operational decision-making such as:
 
 ---
 
-# Data Model
+## Data Model
 
 The Power BI model uses a **star-schema-like structure**.
 
 Primary fact table:
+```
+Orders
