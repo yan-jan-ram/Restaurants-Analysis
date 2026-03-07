@@ -50,12 +50,12 @@ The analysis supports operational decision-making such as:
 
 The Power BI model uses a **star-schema-like structure**.
 
-Primary fact table:
+#### Primary fact table:
 ```
 Orders
 ```
 
-Connected dimension tables:
+#### Connected dimension tables:
 ```
 calendar
 meal_types
@@ -132,3 +132,147 @@ This structure enables efficient filtering across dashboards.
 ```DAX
 Total Orders =
 COUNT(orders[id])
+```
+
+### Total Sales
+
+```DAX
+Total Sales =
+SUM(orders[total_order])
+```
+
+### Sales per Order
+
+```DAX
+Sales per Order =
+DIVIDE(
+    [Total Sales],
+    [Total Orders]
+)
+```
+
+### Commission
+
+```DAX
+Total Commission =
+SUM(orders[commission])
+```
+
+### Order Concentration (Top Restaurants)
+
+```DAX
+Order Concentration =
+DIVIDE(
+    [Top 3 Orders],
+    [Total Orders]
+)
+```
+
+## Key Dashboards / Screenshots
+### 1. Overview Dashboard
+
+Shows platform-level KPIs:
+
+Total Orders
+
+Total Sales
+
+Commission
+
+Sales per Order
+
+Meal Volume
+
+Orders across cities
+
+### 2. Restaurant & Menu Insights
+
+Highlights:
+
+Menu depth
+
+Price spread
+
+Most ordered meal types
+
+Popular serve types
+
+Best-selling meals
+
+### 3. Member Behaviour & Retention
+
+Key analysis:
+
+Retention and churn
+
+Average spend per member
+
+High-value customer identification
+
+Budget vs spending patterns
+
+### 4. Order Behaviour & Growth
+
+Focus areas:
+
+Orders by weekday
+
+Orders by hour of day
+
+Meal count distribution
+
+Weekend vs weekday behaviour
+
+Restaurant growth comparison
+
+### 5. Financial & Operational Metrics
+
+Insights:
+
+Profit analysis
+
+Revenue concentration
+
+Top restaurants by revenue
+
+Commission by city
+
+Most profitable meals
+
+## Project Structure
+```
+Restaurants-Analysis/
+│
+├── Restaurants_analysis.pbix
+│
+├── screenshots/
+│   ├── overview.png
+│   ├── restaurants.png
+│   ├── members.png
+│   ├── orders.png
+│   └── financial.png
+│
+└── README.md
+```
+
+## Future Improvements
+
+#### Possible extensions:
+
+Add cohort retention analysis.
+
+Add forecasting for order demand.
+
+Implement customer segmentation (RFM).
+
+Build drill-through reports for restaurants.
+
+#### Author
+
+Janaki Ram Yandapalli
+
+#### LinkedIn
+www.linkedin.com/in/janaki-ram-yandapalli
+
+#### GitHub
+https://github.com/yan-jan-ram
