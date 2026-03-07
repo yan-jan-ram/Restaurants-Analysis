@@ -12,8 +12,6 @@ Repository: https://github.com/yan-jan-ram/Restaurants-Analysis
 Power BI project analysing restaurant ordering patterns, customer behaviour, restaurant performance and financial metrics using a relational data model.  
 Excel was used for initial cleaning and transformations, while Power BI handled modeling, DAX calculations, and dashboards.
 
-CSV datasets are not included for security and licensing reasons.
-
 ---
 
 ## Business Objective
@@ -269,7 +267,7 @@ Build drill-through reports for restaurants.
 ---
 
 #### Author
-Janaki Ram Yandapalli
+Janakiram Yandapalli
 
 #### LinkedIn
 www.linkedin.com/in/janaki-ram-yandapalli
