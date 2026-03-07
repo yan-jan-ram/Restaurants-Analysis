@@ -279,7 +279,7 @@ Restaurants-Analysis
 │   └── Model-View.png
 │
 └── docs
-    └── project_notes.m
+    └── project_notes.md
 ```
 
 ## Future Improvements
