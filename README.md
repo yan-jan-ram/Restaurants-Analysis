@@ -73,7 +73,7 @@ serve_types
 
 #### Structure
 
-![Model View](screenshots/Model-View.png)
+![Model View](Screenshots/Model-View.png)
 
 This structure enables efficient filtering across dashboards.
 
@@ -160,7 +160,7 @@ DIVIDE(
 
 ### 1. Overview Dashboard
 
-![Dashboard](screenshots/Overview-Dashboard.png)
+![Dashboard](Screenshots/Overview-Dashboard.png)
 
 #### Shows platform-level KPIs:
 
@@ -178,7 +178,7 @@ Orders across cities
 
 ### 2. Restaurant & Menu Insights
 
-![Dashboard](screenshots/Restaurant-and-Menu-Insights.png)
+![Dashboard](Screenshots/Restaurant-and-Menu-Insights.png)
 
 #### Highlights:
 
@@ -194,7 +194,7 @@ Best-selling meals
 
 ### 3. Member Behaviour & Retention
 
-![Dashboard](screenshots/Member-Behavioral-Analysis.png)
+![Dashboard](Screenshots/Member-Behavioral-Analysis.png)
 
 #### Key analysis:
 
@@ -208,7 +208,7 @@ Budget vs spending patterns
 
 ### 4. Order Behaviour & Growth
 
-![Dashboard](screenshots/Order-Behavior-and-Growth-Analysis.png)
+![Dashboard](Screenshots/Order-Behavior-and-Growth-Analysis.png)
 
 #### Focus areas:
 
@@ -224,7 +224,7 @@ Restaurant growth comparison
 
 ### 5. Financial & Operational Metrics
 
-![Dashboard](screenshots/Financial-and-Operational-Metrics.png)
+![Dashboard](Screenshots/Financial-and-Operational-Metrics.png)
 
 #### Insights:
 
