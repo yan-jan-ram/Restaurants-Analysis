@@ -238,18 +238,48 @@ Most profitable meals
 
 ## Project Structure
 ```
-Restaurants-Analysis/
+Restaurants-Analysis
 │
-├── Restaurants_analysis.pbix
+├── README.md
 │
-├── screenshots/
-│   ├── overview.png
-│   ├── restaurants.png
-│   ├── members.png
-│   ├── orders.png
-│   └── financial.png
+├── data
+│   ├── raw
+│   │   ├── cities.csv
+│   │   ├── meals.csv
+│   │   ├── meal_types.csv
+│   │   ├── members.csv
+│   │   ├── restaurants.csv
+│   │   ├── restaurant_types.csv
+│   │   ├── serve_types.csv
+│   │   └── orders.csv
+│   │
+│   └── processed
+│       └── monthly_member_totals.csv
 │
-└── README.md
+├── powerbi
+│   └── Restaurants-Analysis.pbix
+│
+├── sql
+│   ├── order_analysis.sql
+│   ├── members_analysis.sql
+│   ├── restaurant_and_meal_analysis.sql
+│   ├── meal_and_menu_insights_analysis.sql
+│   ├── member_behaviour_and_retention_analysis.sql
+│   ├── orders_trends_and_patterns_analysis.sql
+│   ├── financial_and_performance_analysis.sql
+│   ├── financial_and_operational_metrics_analysis.sql
+│   └── valid_months_view.sql
+│
+├── screenshots
+│   ├── Overview-Dashboard.png
+│   ├── Restaurant-and-Menu-Insights.png
+│   ├── Member-Behavioral-Analysis.png
+│   ├── Order-Behavior-and-Growth-Analysis.png
+│   ├── Financial-and-Operational-Metrics.png
+│   └── Model-View.png
+│
+└── docs
+    └── project_notes.m
 ```
 
 ## Future Improvements
