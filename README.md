@@ -53,3 +53,82 @@ The Power BI model uses a **star-schema-like structure**.
 Primary fact table:
 ```
 Orders
+```
+
+Connected dimension tables:
+```
+calendar
+meal_types
+meals
+member_cities
+members
+monthly_member_totals
+order_details
+order_details_for_meals
+restaurant_cities
+restaurant_types
+restaurants
+serve_types
+```
+
+### Structure
+```
+model-view
+│
+├── orders (fact table)
+│
+├── members
+├── restaurants
+├── meals
+├── restaurant_types
+├── member_cities
+├── restaurant_cities
+├── serve_types
+└── calendar
+```
+
+This structure enables efficient filtering across dashboards.
+
+---
+
+## Key Insights & Findings
+
+### 1. Customer Behaviour
+
+- A small percentage of members contribute disproportionately to total spending.
+- Members typically order **~2 meals per order**, indicating moderate order sizes.
+- Budget vs spending analysis shows that many members consistently spend close to their monthly budget limits.
+
+---
+
+### 2. Restaurant Performance
+
+- Restaurant revenue is concentrated among a small number of high-performing restaurants.
+- Some restaurants show strong month-over-month order growth.
+- Menu depth varies significantly between restaurants.
+
+---
+
+### 3. Order Patterns
+
+- Orders peak during **midday hours**, aligning with lunch demand.
+- Certain weekdays show consistently higher order volumes.
+- Multi-meal orders contribute significantly to overall sales.
+
+---
+
+### 4. Financial Performance
+
+- Commission revenue represents a consistent share of total sales.
+- Some restaurants show higher income efficiency (revenue per order).
+- Revenue concentration analysis highlights potential platform dependency on top restaurants.
+
+---
+
+## DAX Measures
+
+### Total Orders
+
+```DAX
+Total Orders =
+COUNT(orders[id])
