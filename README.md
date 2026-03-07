@@ -172,7 +172,9 @@ DIVIDE(
 
 ### 1. Overview Dashboard
 
-Shows platform-level KPIs:
+![Dashboard](screenshots/dashboard.png)
+
+#### Shows platform-level KPIs:
 
 Total Orders
 
@@ -188,7 +190,9 @@ Orders across cities
 
 ### 2. Restaurant & Menu Insights
 
-Highlights:
+![Dashboard](screenshots/dashboard.png)
+
+#### Highlights:
 
 Menu depth
 
@@ -202,7 +206,9 @@ Best-selling meals
 
 ### 3. Member Behaviour & Retention
 
-Key analysis:
+![Dashboard](screenshots/dashboard.png)
+
+#### Key analysis:
 
 Retention and churn
 
@@ -214,7 +220,9 @@ Budget vs spending patterns
 
 ### 4. Order Behaviour & Growth
 
-Focus areas:
+![Dashboard](screenshots/dashboard.png)
+
+#### Focus areas:
 
 Orders by weekday
 
@@ -228,7 +236,9 @@ Restaurant growth comparison
 
 ### 5. Financial & Operational Metrics
 
-Insights:
+![Dashboard](screenshots/dashboard.png)
+
+#### Insights:
 
 Profit analysis
 
@@ -271,7 +281,6 @@ Build drill-through reports for restaurants.
 ---
 
 #### Author
-
 Janaki Ram Yandapalli
 
 #### LinkedIn
