@@ -158,7 +158,7 @@ DIVIDE(
 
 ### 1. Overview Dashboard
 
-![Dashboard](Screenshots/Overview-Dashboard.png)
+![Dashboard](Screenshots/OverviewDashboard.png)
 
 #### Shows platform-level KPIs:
 
